@@ -26,7 +26,7 @@ El sitio usa HTML, CSS y JavaScript nativos, sin bibliotecas de ejecución ni se
 ├── data/profile.json       # Síntesis pública legible por máquinas
 ├── data/credentials.json   # Índice verificable de registros profesionales
 ├── data/digital-credentials.json # Catálogo Credly y Coursera
-├── credenciales/           # Doce fichas públicas de verificación
+├── credenciales/           # Trece fichas públicas de verificación
 ├── credenciales-digitales/ # Nueve emisiones Credly y diecinueve constancias Coursera
 ├── docencia/
 │   └── six-sigma-lean/     # Aula, centro de misiones, plantillas y datos simulados
@@ -64,7 +64,7 @@ GitHub Pages publica la rama `main` desde la raíz. Cada actualización confirma
 
 ## Criterio de información pública
 
-La representación académica distingue cédulas profesionales registradas, estudios concluidos con titulación pendiente y programas activos en curso. Los números profesionales se publican deliberadamente porque son el dato necesario para la consulta oficial: tres registros cuentan con una ruta individual SEP y nueve utilizan el buscador institucional por número.
+La representación académica distingue cédulas profesionales registradas, estudios concluidos con titulación pendiente y programas activos en curso. Los números profesionales se publican deliberadamente porque son el dato necesario para la consulta oficial: tres registros cuentan con una ruta individual SEP y diez utilizan el buscador institucional por número.
 
 El repositorio no contiene cédulas o títulos digitalizados, constancias consolidadas, CURP, firmas, teléfonos, domicilio ni expedientes probatorios. La arquitectura separa el escaparate público; la verificación nativa en SEP, Credly y Coursera; el acceso selectivo y temporal en Europass; y el archivo maestro privado. La pasarela Europass no contiene identificadores internos ni enlaces personales permanentes.
 
@@ -78,7 +78,7 @@ La subsección [Lean Six Sigma: del problema al control](https://krakaur.github.
 
 ## Actualización del Doctorado en Administración
 
-El Doctorado en Administración de Universidad IEXPRO cuenta con título profesional electrónico expedido el 31 de agosto de 2026 y cédula profesional 15870296. La fecha de conclusión de estudios, 30 de agosto de 2025, permanece diferenciada de la fecha del examen y de expedición del título. El total continúa siendo doce cédulas; CEIT y Universidad Mundial conservan estudios doctorales concluidos con titulación pendiente, y el DSAE UdG continúa en curso.
+El Doctorado en Administración de Universidad IEXPRO cuenta con título profesional electrónico expedido el 31 de agosto de 2026 y cédula profesional 15870296. La fecha de conclusión de estudios, 30 de agosto de 2025, permanece diferenciada de la fecha del examen y de expedición del título. El Doctorado en Ingeniería del Colegio de Estudios e Investigación del Totonacapan cuenta con la cédula profesional 16031219, expedida el 29 de noviembre de 2026. El expediente reúne trece cédulas. El doctorado de Universidad Mundial conserva estudios concluidos con titulación pendiente y el DSAE UdG continúa en curso.
 
 `data/academic-awards.json` preserva la información del título para la regeneración de la ficha pública. La verificación registral SEP conserva su fecha independiente; el documento oficial íntegro permanece fuera del sitio público y pertenece al archivo privado.
 

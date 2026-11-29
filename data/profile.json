@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "updated": "2026-10-19",
+  "updated": "2026-11-29",
   "language": "es-MX",
   "person": {
     "name": "Dirk Hans Krakaur Floranes",
@@ -24,11 +24,11 @@
     "Edición y comunicación científica"
   ],
   "credentials_summary": {
-    "professional_licenses": 12,
-    "doctorate_with_registered_license": 1,
+    "professional_licenses": 13,
+    "doctorate_with_registered_license": 2,
     "masters_with_registered_license": 5,
     "undergraduate_degrees_with_registered_license": 6,
-    "completed_doctoral_programs_pending_degree": 2,
+    "completed_doctoral_programs_pending_degree": 1,
     "active_doctoral_programs": 1
   },
   "credentials_index": "https://krakaur.github.io/#formacion",
@@ -55,7 +55,9 @@
     {
       "program": "Doctorado en Ingeniería",
       "institution": "Colegio de Estudios e Investigación del Totonacapan",
-      "status": "Estudios concluidos; titulación pendiente",
+      "status": "Cédula profesional expedida",
+      "registry_number": "16031219",
+      "license_issued_on": "2026-11-29",
       "grade": "10"
     },
     {

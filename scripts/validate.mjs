@@ -56,7 +56,7 @@ for (const jsonPath of ["data/profile.json", "data/credentials.json", "data/digi
 let credentials = [];
 try {
   credentials = JSON.parse(await readFile(join(root, "data", "credentials.json"), "utf8"));
-  if (!Array.isArray(credentials) || credentials.length !== 12) errors.push("data/credentials.json debe contener 12 registros.");
+  if (!Array.isArray(credentials) || credentials.length !== 13) errors.push("data/credentials.json debe contener 13 registros.");
 } catch {
   credentials = [];
 }
@@ -108,7 +108,7 @@ for (const credential of credentials) {
   }
 }
 
-if (directCount !== 3 || searchCount !== 9) errors.push(`Distribución registral inesperada: ${directCount} directas y ${searchCount} por búsqueda.`);
+if (directCount !== 3 || searchCount !== 10) errors.push(`Distribución registral inesperada: ${directCount} directas y ${searchCount} por búsqueda.`);
 
 let digitalCredentials;
 try {
@@ -288,9 +288,10 @@ try {
   if (/título\s+(?:en trámite|(?:electrónico\s+)?pendiente)/iu.test(doctoral?.status ?? "")) {
     errors.push("El perfil IEXPRO conserva un título pendiente ya expedido.");
   }
-  if (profile.credentials_summary.professional_licenses !== 12 ||
-      profile.credentials_summary.completed_doctoral_programs_pending_degree !== 2 ||
-      profile.credentials_summary.active_doctoral_programs !== 1) errors.push("El resumen doctoral no conserva doce cédulas, dos programas pendientes y uno en curso.");
+  if (profile.credentials_summary.professional_licenses !== credentials.length ||
+      profile.credentials_summary.doctorate_with_registered_license !== 2 ||
+      profile.credentials_summary.completed_doctoral_programs_pending_degree !== 1 ||
+      profile.credentials_summary.active_doctoral_programs !== 1) errors.push("El resumen doctoral no conserva trece cédulas, un programa pendiente de titulación y uno en curso.");
   if (!detail.includes(award?.description ?? "TITULO_AUSENTE") || !detail.includes(award?.title_folio ?? "FOLIO_AUSENTE")) {
     errors.push("La ficha IEXPRO no contiene el título expedido y su folio.");
   }

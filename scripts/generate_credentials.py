@@ -69,6 +69,12 @@ def render_detail(record: dict[str, object]) -> str:
         if direct else
         "La copia de origen no incorpora una ruta QR individual. El registro se comprueba en el portal oficial utilizando el número profesional indicado."
     )
+    if record.get("license_issued_display"):
+        verification_note = "Expedición de la cédula: " + html.escape(str(record["license_issued_display"]))
+        if not direct:
+            explanation = "Escribe el número de cédula en el buscador del Registro Nacional de Profesionistas."
+    else:
+        verification_note = "Comprobación técnica: " + html.escape(str(record.get("verified_at", VERIFIED_AT)))
     action = "Abrir verificación directa" if direct else "Abrir consulta oficial"
     qr_label = "QR de verificación directa SEP" if direct else "QR del portal oficial de consulta"
     areas = "".join(f"<li>{html.escape(area)}</li>" for area in record["areas"])
@@ -122,7 +128,7 @@ def render_detail(record: dict[str, object]) -> str:
           <div class="credential-status-card">
             <span class="verification-badge">{badge}</span>
             <p>Cédula profesional registrada</p>
-            <small>Comprobación técnica: {VERIFIED_AT}</small>
+            <small>{verification_note}</small>
           </div>
         </div>
       </section>
